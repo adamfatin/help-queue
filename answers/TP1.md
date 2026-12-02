@@ -10,3 +10,6 @@ donc aucune route ne correspond : erreur 404.
 Q4:
 On voit le texte " Hello <marquee>Bob! " ecrit tel quel : la balise n'est pas executee.
 {{ }} protege la page : il affiche le HTML comme du texte (protection contre les attaques XSS).
+Q5:
+La table a 7 colonnes : id, name, topic, description, status, created_at, updated_at.
+Je n'ai pas ecrit created_at et updated_at : elles sont creees par la ligne $table->timestamps();
