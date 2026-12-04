@@ -18,3 +18,16 @@ Illuminate\Database\Eloquent\MassAssignmentException  Add [name] to fillable pro
 Q7:
 Mon ticket porte le numéro 4, parce que les tickets sont triés par date de création
 (created_at), du plus ancien au plus récent. Le mien est le plus récent, donc il est en dernier.
+Questions de fin de TP
+
+1. La requête /tickets passe par :
+   routes/web.php → TicketController (méthode index) → modèle Ticket
+   → base de données SQLite → vue tickets/index.blade.php (avec le layout layouts/app.blade.php)
+   → la page est affichée dans le navigateur.
+
+2. Une migration sert à créer ou modifier une table avec du code.
+   C'est mieux qu'une table créée à la main car elle est enregistrée dans Git,
+   et tout le monde peut recréer la même table avec `php artisan migrate`.
+
+3. Ticket::create(...) échouait car Laravel bloque par sécurité le remplissage
+   automatique des champs. Il faut lister les champs autorisés dans $fillable.
