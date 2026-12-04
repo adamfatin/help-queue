@@ -31,3 +31,5 @@ Questions de fin de TP
 
 3. Ticket::create(...) échouait car Laravel bloque par sécurité le remplissage
    automatique des champs. Il faut lister les champs autorisés dans $fillable.
+Bonus:
+/tickets/999 affiche une erreur 404, car le ticket 999 n'existe pas dans la base.
