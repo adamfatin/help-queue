@@ -15,3 +15,6 @@ La table a 7 colonnes : id, name, topic, description, status, created_at, update
 Je n'ai pas ecrit created_at et updated_at : elles sont creees par la ligne $table->timestamps();
 Q6:
 Illuminate\Database\Eloquent\MassAssignmentException  Add [name] to fillable property to allow mass assignment on [App\Models\Ticket].
+Q7:
+Mon ticket porte le numéro 4, parce que les tickets sont triés par date de création
+(created_at), du plus ancien au plus récent. Le mien est le plus récent, donc il est en dernier.
